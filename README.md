@@ -92,7 +92,7 @@ const developer = {
 - 🌱 &nbsp;Currently learning **cloud-native architecture** and **system design**
 - 💡 &nbsp;Passionate about **clean code**, **performance** and **great UX**
 - 🤝 &nbsp;Open to **collaboration** on interesting open-source projects
-- 📫 &nbsp;Reach me at **YOUR_EMAIL**
+- 📫 &nbsp;Reach me at **rishafyaskha@gmail.com**
 
 ---
 
